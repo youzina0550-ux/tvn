@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tvN 즐거움엔 끝이 없다.</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/tvn.css">
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/tvn.js"></script>
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <h1><a href="#"><img src="img/tvN_logo.png" alt="로고"></a></h1>
+        </header>
+
+        <section class="mainTitle">
+            <h2>즐거움에 끝이 없다, <span>tvN</span></h2>
+            <nav class="sns">
+                <a href="facebook" target="_blank" title="페이스북 새 창으로 이동">
+                    <img src="img/ico_facebook.png" alt="페이스북">
+                </a>
+                <a href="instagram" target="_blank" title="인스타그램 새 창으로 이동">
+                    <img src="img/ico_insta.png" alt="인스타그램">
+                </a>
+                <a href="youtube" target="_blank" title="유튜브 새 창으로 이동">
+                    <img src="img/ico_youtube.png" alt="유튜브">
+                </a>
+            </nav>
+        </section>
+
+        <figure id="vidWrap">
+            <article>
+                <h3>CRUSH</h3>
+                <video loop muted autoplay controls>
+                    <source src="img/vid/CRUSH_WooAh.mp4" type="video/mp4">
+                </video> <!-- muted 설정 안하면 자동재생 안됨 -->
+                <h4>WooAh</h4>
+                <p>
+                    우아 우아 우아해 <br>
+                    나른해요 그대 곁에 있을 때 <br>
+                    콧노랠 부르게 해주네요 <br>
+                    너무 아름다워 환하게 웃는 <br>
+                    맑은 햇살 같아요 <br>
+                    날 밝혀줘 baby woo
+                </p>
+            </article>
+
+            <article>
+                <h3>HONNE</h3>
+                <video loop muted autoplay controls>
+                    <source src="img/vid/HONNE_3am.mp4" type="video/mp4">
+                </video> <!-- muted 설정 안하면 자동재생 안됨 -->
+                <h4>3am</h4>
+                <p>
+                    It's in the eye of the beholder <br>
+                    And it's you I'm looking at <br>
+                    Your freckles paint a constellation <br>
+                    But I know where I'm going <br>
+                    I have known a long long time
+                </p>
+            </article>
+
+            <article>
+                <h3>UrbanZakapa</h3>
+                <video loop muted autoplay controls>
+                    <source src="img/vid/UrbanZakapa_IDon'tLoveYou.mp4" type="video/mp4">
+                </video> <!-- muted 설정 안하면 자동재생 안됨 -->
+                <h4>I don't love you</h4>
+                <p>
+                    무슨 말을 할까 <br>
+                    고개만 떨구는 나 <br>
+                    그런 날 바라보는 너 <br>
+                    그 어색한 침묵 <br>
+                    널 사랑하지 않아 <br>
+                    너도 알고 있겠지만
+                </p>
+            </article>
+
+            <article>
+                <h3>YerinBaek</h3>
+                <video loop muted autoplay controls>
+                    <source src="img/vid/YerinBaek_ByeByeMyBlue.mp4" type="video/mp4">
+                </video> <!-- muted 설정 안하면 자동재생 안됨 -->
+                <h4>Bye Bye My Blue</h4>
+                <p>
+                    난 왜 니가 가진 것들을 <br>
+                    감당하지도 못할 것들을 <br>
+                    여기서 무얼 더 나아지고픈 걸까 <br>
+                    너도 똑같은 거 다 아는데 <br>
+                    내가 이기적인 걸까
+                </p>
+            </article>
+        </figure>
+        <!-- //figure -->
+
+        <div id="modal">
+            <button class="btnClose" aria-label="닫기">X</button> 
+            <!-- aria-label : 사용자 정의 속성 -->
+            <div class="vid">
+                <video muted loop>
+                    <source src="img/vid/CRUSH_WooAh.mp4">
+                </video>
+            </div>
+            <div class="vid">
+                <video muted loop>
+                    <source src="img/vid/HONNE_3am.mp4">
+                </video>
+            </div>
+            <div class="vid">
+                <video muted loop>
+                    <source src="img/vid/UrbanZakapa_IDon'tLoveYou.mp4">
+                </video>
+            </div>
+            <div class="vid">
+                <video muted loop>
+                    <source src="img/vid/YerinBaek_ByeByeMyBlue.mp4">
+                </video>
+            </div>
+        </div>
+
+        <footer>
+            <div class="inner">
+                <nav class="fnb">
+                    <a href="">Sitemap</a>
+                    <a href="">Cummunity</a>
+                    <a href="">Contact</a>
+                </nav>
+                <p class="copy">
+                    copyright &copy; <a href="/">tvN</a>. All right reserved.
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

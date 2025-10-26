@@ -1,0 +1,110 @@
+@charset "utf-8";
+
+/* header */
+header {
+    width: 100%;    
+    position: absolute;
+    background-color: #fff;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s;
+}
+
+header > .inner {
+    max-width: 1400px;
+    height: 70px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    line-height: 70px;
+}
+
+.gnb{
+    display: flex;
+    gap: 70px;
+}
+
+.gnb > a {
+    display: block;
+    padding: 0 30px;
+    line-height: 70px;
+    transition: all 0.2s;
+}
+
+.gnb > a:hover,
+.gnb > a:focus {
+    background: #222;
+    color: #fff;
+}
+
+/* section */
+section {
+    max-width: 1400px;
+    height: calc(100vh - 70px);
+    margin: 0 auto;
+    text-align: center;
+    line-height: 100vh;
+    font-size: 70px;
+    font-weight: 700;
+    color: #000
+}
+#section01 {background: skyblue;}
+#section02 {background: lightpink;}
+#section03 {background: lightgreen;}
+#section04 {background: lightsalmon;}
+#section05 {background: #97a3ae;}
+
+section p {
+    margin-top: 150px;
+    margin-bottom: 20px;
+}
+
+/* clone 헤더 - 복제된 헤더영역 */
+.header_clone {
+    position: fixed;
+    width: 100%;
+    height: 40px;
+    top: -40px;
+    z-index: 10;
+    opacity: 0.7;
+    background: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.7);
+    transition: all 0.3s;
+}
+
+.header_clone:hover {
+    opacity: 1;
+}
+
+.header_clone > .inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_clone .logo {
+    font-size: 20px;
+    line-height: 35px;
+    color: #fff;
+}
+
+.header_clone .gnb {
+    font-size: 15px;
+}
+
+.header_clone .gnb > a {
+    color: #eee;
+    line-height: 35px;
+}
+
+.header_clone .gnb > a:hover,
+.header_clone .gnb > a:focus {
+    color: #eee;
+    background: #0af;
+}
+.header_clone.on {
+    top: 0;
+}
